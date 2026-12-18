@@ -184,7 +184,7 @@
     warehouse: {
       kicker: 'Приоритет №1 · Складской аутсорсинг',
       title: 'Складской персонал по договору и табелю',
-      lead: 'Погрузка и разгрузка фур, фасовка, упаковка и комплектация заказов. Бригада приезжает со старшим, а закрытие идёт по подписанному табелю.',
+      lead: 'Погрузка и разгрузка фур, фасовка, упаковка и комплектация заказов. Сотрудники выходят в опрятной рабочей форме со старшим бригады, а учёт идёт по подписанному табелю.',
       sceneTag: '3D-сетка стеллажей',
       hint: 'Проведите по фону',
       imgWebp: 'assets/img/loading-960.webp',
@@ -647,9 +647,9 @@
       fctx.globalCompositeOperation = 'source-over';
       fctx.clearRect(0, 0, fw, fh);
       const grad = fctx.createLinearGradient(0, 0, fw, fh);
-      grad.addColorStop(0, 'rgba(225, 241, 244, 0.84)');
-      grad.addColorStop(0.5, 'rgba(242, 249, 250, 0.78)');
-      grad.addColorStop(1, 'rgba(205, 232, 236, 0.84)');
+      grad.addColorStop(0, 'rgba(225, 241, 244, 0.62)');
+      grad.addColorStop(0.5, 'rgba(242, 249, 250, 0.54)');
+      grad.addColorStop(1, 'rgba(205, 232, 236, 0.62)');
       fctx.fillStyle = grad;
       fctx.fillRect(0, 0, fw, fh);
 
@@ -841,7 +841,7 @@
     dir: 'warehouse',
     work: 'Погрузка и разгрузка',
     count: 6,
-    shift: 'Дневная смена (8–12 ч)',
+    shift: 'Дневная смена',
     vat: 'Договор с НДС'
   };
 
@@ -961,7 +961,7 @@
   });
 
   function setHeadcount(val) {
-    const next = clamp(parseInt(val, 10) || 2, 2, 40);
+    const next = clamp(parseInt(val, 10) || 1, 1, 40);
     if (next !== cfgState.count) {
       cfgState.count = next;
       updateSummary(true);
@@ -1108,7 +1108,7 @@
     const commentVal = (leadComment?.value || '').trim();
 
     if (successDetails) {
-      successDetails.textContent = `${nameVal ? nameVal + ', перезвоним' : 'Перезвоним'} в течение 15 минут на номер ${leadPhone.value} и подготовим индивидуальный расчёт.`;
+      successDetails.textContent = `${nameVal ? nameVal + ', свяжемся с вами' : 'Свяжемся с вами'} в ближайшее рабочее время по номеру ${leadPhone.value} и подготовим индивидуальный расчёт.`;
     }
     if (successSpecBox) {
       successSpecBox.textContent = `Состав заявки: ${specLine}${commentVal ? ' · Комментарий: ' + commentVal : ''}`;
