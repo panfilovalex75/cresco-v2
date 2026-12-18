@@ -183,14 +183,14 @@
   const SCENES = {
     warehouse: {
       kicker: 'Приоритет №1 · Складской аутсорсинг',
-      title: 'Складской персонал по договору и табелю',
-      lead: 'Погрузка и разгрузка фур, фасовка, упаковка и комплектация заказов. Сотрудники выходят в опрятной рабочей форме со старшим бригады, а учёт идёт по подписанному табелю.',
+      title: 'Складской персонал на вашу смену',
+      lead: 'Погрузка и разгрузка фур, фасовка, упаковка и комплектация заказов. Сотрудники выходят в опрятной рабочей форме, а старший бригады отвечает за чёткую организацию смены.',
       sceneTag: '3D-сетка стеллажей',
       hint: 'Проведите по фону',
       imgWebp: 'assets/img/loading-960.webp',
       imgJpg: 'assets/img/loading-960.jpg',
       imgAlt: 'Складской персонал CRESCO на погрузке и разгрузке',
-      caption: 'Старший бригады принимает задачу на рампе, расставляет людей и ведёт табель.',
+      caption: 'Старший бригады принимает задачу на рампе, расставляет людей и следит за ходом смены.',
       bullets: [
         'Ручная погрузка и разгрузка фур, контейнеров, вагонов',
         'Фасовка сыпучих, штучных и пищевых товаров (есть медкнижки)',
@@ -201,7 +201,7 @@
     cleaning: {
       kicker: 'Приоритет №2 · Промышленный и складской клининг',
       title: 'Чистые склады, цеха и офисы без остановки отгрузок',
-      lead: 'Регулярная и генеральная уборка помещений, поломоечные машины и ночные смены. Можно вести одним договором вместе со складским персоналом.',
+      lead: 'Регулярная и генеральная уборка помещений, поломоечные машины и ночные смены. Можно совместить со складским персоналом и поручить одному исполнителю.',
       sceneTag: 'Матовое стекло · блик',
       hint: 'Проведите — протрите блик',
       imgWebp: 'assets/img/cleaning-960.webp',
@@ -841,8 +841,7 @@
     dir: 'warehouse',
     work: 'Погрузка и разгрузка',
     count: 6,
-    shift: 'Дневная смена',
-    vat: 'Договор с НДС'
+    shift: 'Дневная смена'
   };
 
   const cfgDirGroup = document.getElementById('cfgDirGroup');
@@ -915,7 +914,6 @@
     if (sumWork) sumWork.textContent = cfgState.work;
     if (sumComposition) sumComposition.textContent = compText;
     if (sumShift) sumShift.textContent = cfgState.shift;
-    if (sumDocs) sumDocs.textContent = `Табель, акт · ${cfgState.vat}`;
 
     if (bounce && headcountDisplay) springBounceElement(headcountDisplay);
   }
@@ -1103,7 +1101,7 @@
     // State 3: Particles + Snow Sweep + Confirmation
     phoneField?.classList.remove('is-error');
     const dirLabel = DIR_META[cfgState.dir].label;
-    const specLine = `${dirLabel} · ${cfgState.work} · ${cfgState.count} ${pluralPeople(cfgState.count)} · ${cfgState.shift} · ${cfgState.vat}`;
+    const specLine = `${dirLabel} · ${cfgState.work} · ${cfgState.count} ${pluralPeople(cfgState.count)} · ${cfgState.shift}`;
     const nameVal = (leadName?.value || '').trim();
     const commentVal = (leadComment?.value || '').trim();
 
