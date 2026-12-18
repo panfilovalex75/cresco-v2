@@ -1,0 +1,325 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 8 388 332" width="388" height="332">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F2A900" stop-opacity="0.55"/>
+      <stop offset="65%" stop-color="#F2A900" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F2A900" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE79A" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#FFE79A" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="core" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#FFE79A"/>
+      <stop offset="55%" stop-color="#F2A900"/>
+      <stop offset="100%" stop-color="#C98600"/>
+    </radialGradient>
+
+    <radialGradient id="coreBright" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="50%" stop-color="#FFE79A"/>
+      <stop offset="100%" stop-color="#F2A900"/>
+    </radialGradient>
+
+    <radialGradient id="innerGold" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE79A" stop-opacity="0.65"/>
+      <stop offset="60%" stop-color="#F2A900" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F2A900" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="0%" y2="100%" gradientUnits="userSpaceOnUse">
+      <stop offset="40" stop-color="#1E4E8C"/>
+      <stop offset="180" stop-color="#155E75"/>
+      <stop offset="315" stop-color="#0E6B4F"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E0FF"/>
+      <stop offset="50%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#0090CC"/>
+    </linearGradient>
+
+    <linearGradient id="ringGrad2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E0FF"/>
+      <stop offset="50%" stop-color="#00C2FF"/>
+      <stop offset="100%" stop-color="#0090CC"/>
+    </linearGradient>
+
+    <linearGradient id="divider" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E6B4F" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#0E6B4F" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#0E6B4F" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0E6B4F" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="coreShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="7"/>
+      <feOffset dx="0" dy="5" result="off"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.42"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="nodeShadow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+      <feOffset dx="0" dy="3" result="off"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.3"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="textShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="1.5"/>
+      <feOffset dx="0" dy="2" result="off"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="runnerGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+
+    <filter id="trailGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+
+    <filter id="sparkGlow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+
+    <filter id="starGlow" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="1.2"/>
+    </filter>
+  </defs>
+
+
+  <!-- Фоновые искры -->
+  <circle cx="60" cy="60" r="1.5" fill="#1E4E8C" filter="url(#starGlow)">
+    <animate attributeName="opacity" values="0;0.6;0" dur="4s" begin="0s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="160" cy="30" r="1.5" fill="#0E6B4F" filter="url(#starGlow)">
+    <animate attributeName="opacity" values="0;0.5;0" dur="5s" begin="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="420" cy="70" r="1.5" fill="#1E4E8C" filter="url(#starGlow)">
+    <animate attributeName="opacity" values="0;0.6;0" dur="4.5s" begin="2.3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="30" cy="180" r="1.5" fill="#1E4E8C" filter="url(#starGlow)">
+    <animate attributeName="opacity" values="0;0.5;0" dur="5.5s" begin="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="420" cy="240" r="1.5" fill="#0E6B4F" filter="url(#starGlow)">
+    <animate attributeName="opacity" values="0;0.5;0" dur="4.2s" begin="3s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="330" r="1.5" fill="#F2A900" filter="url(#starGlow)">
+    <animate attributeName="opacity" values="0;0.6;0" dur="5s" begin="1.7s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Micro-rotation -->
+  <g transform="translate(230 190)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="0;0.3;0;-0.3;0" dur="8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1;0.4 0 0.2 1"/>
+
+      <circle cx="0" cy="30" r="135" fill="url(#glow)">
+        <animate attributeName="r" values="125;148;125" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="30" r="110" fill="url(#glow2)">
+        <animate attributeName="r" values="105;125;105" dur="3.6s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.4;0.8;0.4" dur="3.6s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="0" cy="30" r="100" fill="none" stroke="#F2A900" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="100;190" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-width" values="2.5;0.3" dur="2.8s" begin="0.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="0" cy="30" r="100" fill="none" stroke="#F2A900" stroke-width="2" opacity="0">
+        <animate attributeName="r" values="100;190" dur="2.8s" begin="2.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0" dur="2.8s" begin="2.0s" repeatCount="indefinite"/>
+        <animate attributeName="stroke-width" values="2.5;0.3" dur="2.8s" begin="2.0s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Треугольник -->
+  <path d="M 230 40 L 65 315 L 395 315 Z" fill="none" stroke="url(#flowGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="950" stroke-dashoffset="950" opacity="0.95">
+    <animate attributeName="stroke-dashoffset" from="950" to="0" dur="1.6s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.25 0.1 0.25 1"/>
+    <animate attributeName="opacity" values="0.85;1;0.85" dur="3.2s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Бегунок -->
+  <circle r="2.5" fill="#00C2FF" opacity="0.25" filter="url(#trailGlow)">
+    <animateMotion dur="6s" begin="-0.3s" repeatCount="indefinite" path="M 230 40 L 65 315 L 395 315 Z"/>
+  </circle>
+  <circle r="3.5" fill="#00C2FF" opacity="0.5" filter="url(#trailGlow)">
+    <animateMotion dur="6s" begin="-0.15s" repeatCount="indefinite" path="M 230 40 L 65 315 L 395 315 Z"/>
+  </circle>
+  <circle r="11" fill="#00C2FF" opacity="0.4" filter="url(#runnerGlow)">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 230 40 L 65 315 L 395 315 Z"/>
+  </circle>
+  <circle r="5" fill="#00E0FF" opacity="0.95">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 230 40 L 65 315 L 395 315 Z"/>
+  </circle>
+  <circle r="2" fill="#FFFFFF">
+    <animateMotion dur="6s" repeatCount="indefinite" path="M 230 40 L 65 315 L 395 315 Z"/>
+  </circle>
+
+  <!-- Кольца -->
+  <circle cx="230" cy="220" r="120" fill="none" stroke="url(#ringGrad2)" stroke-width="2.5" opacity="0.75" stroke-dasharray="100 660" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="360 230 220" to="0 230 220" dur="18s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="230" cy="220" r="106" fill="none" stroke="url(#ringGrad1)" stroke-width="3.5" opacity="1" stroke-dasharray="80 580" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 230 220" to="360 230 220" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+    <animate attributeName="stroke-width" values="2.5;4.5;2.5" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="230" cy="220" r="55" fill="url(#innerGold)">
+    <animate attributeName="r" values="50;62;50" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Буква C -->
+  <g transform="translate(230 220)">
+    <g>
+      <path d="M 60.8 -60.8 A 86 86 0 1 0 60.8 60.8" fill="none" stroke="url(#core)" stroke-width="28" stroke-linecap="round" filter="url(#coreShadow)"/>
+
+      <path d="M 60.8 -60.8 A 86 86 0 1 0 60.8 60.8" fill="none" stroke="url(#coreBright)" stroke-width="28" stroke-linecap="round" opacity="0">
+        <animate attributeName="opacity" values="0;0.7;0" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      </path>
+
+      <path d="M 51 -51 A 76 76 0 0 0 -15 -72" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.6">
+        <animate attributeName="opacity" values="0.5;0.75;0.5" dur="2.4s" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1" repeatCount="indefinite"/>
+      </path>
+
+      <animateTransform attributeName="transform" type="scale" values="1;1.07;1" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+    </g>
+  </g>
+
+  <!-- Заказчик -->
+  <g transform="translate(230 40)">
+    <g>
+      <g>
+        <circle cx="0" cy="0" r="22" fill="#1E4E8C" filter="url(#nodeShadow)"/>
+        <circle cx="0" cy="0" r="9" fill="#F1F5F9"/>
+        <circle cx="0" cy="0" r="4" fill="#1E4E8C"/>
+        <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" keyTimes="0;0.005;0.02;0.06;1" values="1;0.9;1.15;1;1"/>
+      </g>
+
+      <circle cx="0" cy="0" r="22" fill="#00E0FF" opacity="0">
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.06;1" values="0;1;0;0"/>
+      </circle>
+
+      <circle cx="0" cy="0" r="22" fill="none" stroke="#00E0FF" stroke-width="2.5" opacity="0">
+        <animate attributeName="r" dur="6s" repeatCount="indefinite" keyTimes="0;0.06;1" values="22;34;34"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.06;1" values="0.95;0;0"/>
+      </circle>
+
+      <circle r="2" fill="#00E0FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;0;-28;-28"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;0;-20;-20"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;1;0;0"/>
+      </circle>
+      <circle r="2" fill="#00E0FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;0;30;30"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;0;-18;-18"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;1;0;0"/>
+      </circle>
+      <circle r="2" fill="#5BE5FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;0;0;0"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;0;-32;-32"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.02;0.1;1" values="0;1;0;0"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Левый работник -->
+  <g transform="translate(65 315)">
+    <g>
+      <g>
+        <circle cx="0" cy="0" r="18" fill="#0E6B4F" filter="url(#nodeShadow)"/>
+        <circle cx="0" cy="0" r="7" fill="#F1F5F9"/>
+        <circle cx="0" cy="0" r="3" fill="#0E6B4F"/>
+        <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" keyTimes="0;0.325;0.34;0.393;1" values="1;1;0.9;1;1"/>
+      </g>
+
+      <circle cx="0" cy="0" r="18" fill="#00E0FF" opacity="0">
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.32;0.353;0.393;1" values="0;0;1;0;0"/>
+      </circle>
+
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#00E0FF" stroke-width="2.5" opacity="0">
+        <animate attributeName="r" dur="6s" repeatCount="indefinite" keyTimes="0;0.333;0.393;1" values="18;18;28;28"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.333;0.393;1" values="0;0.95;0;0"/>
+      </circle>
+
+      <circle r="2" fill="#00E0FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;0;-26;-26"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;0;18;18"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;1;0;0"/>
+      </circle>
+      <circle r="2" fill="#00E0FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;0;-22;-22"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;0;-22;-22"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;1;0;0"/>
+      </circle>
+      <circle r="2" fill="#5BE5FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;0;0;0"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;0;-28;-28"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.34;0.42;1" values="0;1;0;0"/>
+      </circle>
+    </g>
+  </g>
+
+  <!-- Правый работник -->
+  <g transform="translate(395 315)">
+    <g>
+      <g>
+        <circle cx="0" cy="0" r="18" fill="#0E6B4F" filter="url(#nodeShadow)"/>
+        <circle cx="0" cy="0" r="7" fill="#F1F5F9"/>
+        <circle cx="0" cy="0" r="3" fill="#0E6B4F"/>
+        <animateTransform attributeName="transform" type="scale" dur="6s" repeatCount="indefinite" keyTimes="0;0.66;0.674;0.727;1" values="1;1;0.9;1;1"/>
+      </g>
+
+      <circle cx="0" cy="0" r="18" fill="#00E0FF" opacity="0">
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.653;0.687;0.727;1" values="0;0;1;0;0"/>
+      </circle>
+
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#00E0FF" stroke-width="2.5" opacity="0">
+        <animate attributeName="r" dur="6s" repeatCount="indefinite" keyTimes="0;0.667;0.727;1" values="18;18;28;28"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.667;0.727;1" values="0;0.95;0;0"/>
+      </circle>
+
+      <circle r="2" fill="#00E0FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;0;26;26"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;0;18;18"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;1;0;0"/>
+      </circle>
+      <circle r="2" fill="#00E0FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;0;22;22"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;0;-22;-22"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;1;0;0"/>
+      </circle>
+      <circle r="2" fill="#5BE5FF" filter="url(#sparkGlow)" opacity="0">
+        <animate attributeName="cx" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;0;0;0"/>
+        <animate attributeName="cy" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;0;-28;-28"/>
+        <animate attributeName="opacity" dur="6s" repeatCount="indefinite" keyTimes="0;0.674;0.754;1" values="0;1;0;0"/>
+      </circle>
+    </g>
+  </g>
+
+</svg>

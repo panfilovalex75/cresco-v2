@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="CRESCO">
+  <rect width="64" height="64" fill="#ffffff"/>
+  <g transform="translate(8 6)">
+    <path d="M24 4 L44 40 H4 Z" fill="none" stroke="#102848" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="24" cy="4" r="3.2" fill="#088078"/>
+    <circle cx="24" cy="4" r="1.1" fill="#ffffff"/>
+    <circle cx="44" cy="40" r="3.2" fill="#088078"/>
+    <circle cx="44" cy="40" r="1.1" fill="#ffffff"/>
+    <circle cx="4" cy="40" r="3.2" fill="#088078"/>
+    <circle cx="4" cy="40" r="1.1" fill="#ffffff"/>
+    <text x="24" y="34" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="28" font-weight="800" fill="#F8A028">C</text>
+  </g>
+</svg>

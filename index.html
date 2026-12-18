@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>CRESCO Outsourcing — складской персонал, клининг и территория по договору и табелю</title>
+  <meta name="description" content="Складской персонал CRESCO Outsourcing: погрузка и разгрузка, фасовка, упаковка, комплектация. Клининг складов и цехов, уборка снега и благоустройство территории. Договор, табель, НДС или без НДС." />
+  <meta name="theme-color" content="#102848" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CRESCO Outsourcing — складской персонал по договору и табелю" />
+  <meta property="og:description" content="Люди на склад: погрузка, фасовка, упаковка, комплектация. Клининг, уборка снега и ландшафтный дизайн — одним договором." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- HEADER -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="CRESCO Outsourcing — на главную">
+        <img src="assets/brand/cresco-logo-header-dark.svg" alt="CRESCO Outsourcing" class="brand-logo brand-logo-dark" width="160" height="44" />
+        <img src="assets/brand/cresco-logo-header.svg" alt="CRESCO Outsourcing" class="brand-logo brand-logo-light" width="160" height="44" />
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#warehouse">Склад</a>
+        <a href="#cleaning">Клининг</a>
+        <a href="#territory">Снег и ландшафт</a>
+        <a href="#configurator">Подбор бригады</a>
+        <a href="#cases">До / После</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="sound-toggle" id="soundToggle" aria-pressed="false" title="Включить или выключить мягкие тактильные звуки">
+          <span class="sound-dot" aria-hidden="true"></span>
+          <span class="sound-icon" aria-hidden="true">♪</span>
+          <span class="sound-label">Звук: Выкл</span>
+        </button>
+        <a href="tel:+79035192025" class="phone-link">8 903 519-20-25</a>
+        <a href="#configurator" class="btn btn-primary btn-sm header-cta">Подобрать бригаду</a>
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE DRAWER -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#warehouse" class="drawer-link">Склад — погрузка, фасовка, упаковка</a>
+    <a href="#cleaning" class="drawer-link">Клининг складов и цехов</a>
+    <a href="#territory" class="drawer-link">Уборка снега и ландшафт</a>
+    <a href="#configurator" class="drawer-link">Подбор состава бригады</a>
+    <a href="#cases" class="drawer-link">Примеры До / После</a>
+    <a href="#contacts" class="drawer-link">Контакты</a>
+    <div style="margin-top:auto; display:grid; gap:10px;">
+      <a href="tel:+79035192025" class="btn btn-primary btn-lg">Позвонить: 8 903 519-20-25</a>
+      <a href="https://wa.me/79035192025" target="_blank" rel="noopener" class="btn btn-glass btn-lg">Написать в WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- HERO WITH 4 LIVE INTERACTIVE SCENES -->
+  <main id="top">
+    <section class="hero" id="hero" data-scene="warehouse">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="container hero-content">
+        <div class="hero-left">
+          <div class="scene-switcher" role="tablist" aria-label="Направления CRESCO">
+            <button type="button" class="scene-tab is-active" role="tab" aria-selected="true" data-scene="warehouse">
+              <span class="scene-dot"></span>Склад
+            </button>
+            <button type="button" class="scene-tab" role="tab" aria-selected="false" data-scene="cleaning">
+              <span class="scene-dot"></span>Клининг
+            </button>
+            <button type="button" class="scene-tab" role="tab" aria-selected="false" data-scene="snow">
+              <span class="scene-dot"></span>Уборка снега
+            </button>
+            <button type="button" class="scene-tab" role="tab" aria-selected="false" data-scene="landscape">
+              <span class="scene-dot"></span>Ландшафт
+            </button>
+          </div>
+
+          <div class="hero-kicker" id="heroKicker">Приоритет №1 · Складской аутсорсинг</div>
+          <h1 class="hero-title" id="heroTitle">Складской персонал по договору и табелю</h1>
+          <p class="hero-lead" id="heroLead">
+            Погрузка и разгрузка фур, фасовка, упаковка и комплектация заказов. Бригада приезжает со старшим, а закрытие идёт по подписанному табелю.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#configurator" class="btn btn-primary btn-lg" id="heroConfigCta">Подобрать состав бригады</a>
+            <a href="tel:+79035192025" class="btn btn-glass btn-lg">8 903 519-20-25</a>
+          </div>
+
+          <div class="hero-facts">
+            <div class="hero-fact">
+              <div class="hero-fact-val">от 2 часов</div>
+              <div class="hero-fact-lbl">срочный выход бригады на объект</div>
+            </div>
+            <div class="hero-fact">
+              <div class="hero-fact-val">от 2 чел. / 4 ч</div>
+              <div class="hero-fact-lbl">минимальный формат смены</div>
+            </div>
+            <div class="hero-fact">
+              <div class="hero-fact-val">НДС / без НДС</div>
+              <div class="hero-fact-lbl">договор, табели, акты и счета</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-glass-panel" aria-live="polite">
+          <div class="panel-top">
+            <span class="panel-badge"><span class="live-pulse"></span><span id="panelSceneTag">3D-сетка стеллажей</span></span>
+            <span class="panel-hint" id="panelHint">Проведите по фону</span>
+          </div>
+
+          <div class="panel-photo-wrap">
+            <picture>
+              <source id="panelImgWebp" srcset="assets/img/loading-960.webp" type="image/webp" />
+              <img id="panelImg" src="assets/img/loading-960.jpg" alt="Складской персонал CRESCO на объекте" width="960" height="600" />
+            </picture>
+            <div class="panel-photo-caption" id="panelCaption">
+              Старший бригады принимает задачу на рампе, расставляет людей и ведёт табель.
+            </div>
+          </div>
+
+          <ul class="panel-list" id="panelList">
+            <li>Ручная погрузка и разгрузка фур, контейнеров, вагонов</li>
+            <li>Фасовка сыпучих, штучных и пищевых товаров (есть медкнижки)</li>
+            <li>Упаковка, маркировка, подготовка поставок для маркетплейсов</li>
+          </ul>
+
+          <div class="panel-footer-row">
+            <span class="panel-footer-note">Индивидуальный расчёт за 15 минут</span>
+            <button type="button" class="btn btn-teal btn-sm" id="panelQuickPick">Собрать смену →</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- PRIORITY 1: WAREHOUSE -->
+    <section class="section" id="warehouse">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="priority-tag">Приоритет 01 · Основное направление</div>
+            <h2 class="section-title">Склад: погрузка, фасовка, упаковка и комплектация</h2>
+            <p class="section-sub">
+              Основная работа CRESCO: люди на день, на сезонный пик или постоянной сменой. Работаем днём, ночью, в выходные и праздники.
+            </p>
+          </div>
+          <a href="#configurator" class="btn btn-outline-dark">Собрать складскую бригаду</a>
+        </div>
+
+        <div class="warehouse-grid">
+          <article class="service-card" data-reveal>
+            <div class="service-media">
+              <picture>
+                <source srcset="assets/img/loading-960.webp" type="image/webp" />
+                <img src="assets/img/loading-960.jpg" alt="Погрузка и разгрузка фур на складе" width="960" height="540" loading="lazy" />
+              </picture>
+              <span class="service-chip">Склад · 01</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Погрузка и разгрузка</h3>
+              <p class="service-desc">Грузчики и такелажники разгрузят фуру, контейнер или вагон и разложат товар по складу.</p>
+              <ul class="service-bullets">
+                <li>Ручная погрузка и разгрузка: фуры, контейнеры, газели, вагоны</li>
+                <li>Паллетирование, стрейчевание, маркировка паллет</li>
+                <li>Приёмка по количеству, сверка с накладными и такелаж</li>
+                <li>Старший бригады на объекте и почасовой табель</li>
+              </ul>
+              <div class="service-foot">
+                <span class="service-meta">Выход от 2 часов · днём и ночью</span>
+                <button type="button" class="btn btn-teal btn-sm pick-work-btn" data-dir="warehouse" data-work="Погрузка и разгрузка">Подобрать бригаду</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-media">
+              <picture>
+                <source srcset="assets/img/repacking-960.webp" type="image/webp" />
+                <img src="assets/img/repacking-960.jpg" alt="Фасовка сыпучих и штучных товаров" width="960" height="540" loading="lazy" />
+              </picture>
+              <span class="service-chip">Склад · 02</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Фасовка</h3>
+              <p class="service-desc">Фасуем сыпучие, штучные и пищевые товары по весу и по количеству — вручную или на вашем оборудовании.</p>
+              <ul class="service-bullets">
+                <li>Сыпучие продукты: крупы, специи, корма, стройсмеси</li>
+                <li>Взвешивание, дозирование и контроль веса</li>
+                <li>Сотрудники с медкнижками для пищевых производств</li>
+                <li>Этикетки, даты на упаковке и отчёт о выработке</li>
+              </ul>
+              <div class="service-foot">
+                <span class="service-meta">Ручная фасовка или линия заказчика</span>
+                <button type="button" class="btn btn-teal btn-sm pick-work-btn" data-dir="warehouse" data-work="Фасовка">Подобрать бригаду</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-media">
+              <picture>
+                <source srcset="assets/img/packaging-960.webp" type="image/webp" />
+                <img src="assets/img/packaging-960.jpg" alt="Упаковка и комплектация для маркетплейсов" width="960" height="540" loading="lazy" />
+              </picture>
+              <span class="service-chip">Склад · 03</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Упаковка и комплектация</h3>
+              <p class="service-desc">Упакуем в короба и плёнку, соберём наборы, наклеим маркировку и подготовим поставку для маркетплейса.</p>
+              <ul class="service-bullets">
+                <li>Короба, пакеты, стрейч, термоусадка, подарочные и промо-наборы</li>
+                <li>Стикеровка, маркировка, нанесение кодов и листы сборки</li>
+                <li>Переупаковка, перемаркировка, исправление брака упаковки</li>
+                <li>Контроль качества и фотоотчёт по партиям</li>
+              </ul>
+              <div class="service-foot">
+                <span class="service-meta">Под стандарты сетей и маркетплейсов</span>
+                <button type="button" class="btn btn-teal btn-sm pick-work-btn" data-dir="warehouse" data-work="Упаковка и комплектация">Подобрать бригаду</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <div class="service-media">
+              <picture>
+                <source srcset="assets/img/picking-960.webp" type="image/webp" />
+                <img src="assets/img/picking-960.jpg" alt="Складской персонал: комплектовщики и кладовщики" width="960" height="540" loading="lazy" />
+              </picture>
+              <span class="service-chip">Склад · 04</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title">Складской персонал на смену</h3>
+              <p class="service-desc">Комплектовщики, кладовщики, сортировщики и операторы погрузчиков под график вашего склада.</p>
+              <ul class="service-bullets">
+                <li>Сборка заказов, приёмка, сортировка возвратов и пересорта</li>
+                <li>Операторы погрузчиков и штабелёров с удостоверением</li>
+                <li>Помощь в инвентаризации и подмена штата на время отпусков</li>
+                <li>Постоянные бригады: закреплённый состав за вашим объектом</li>
+              </ul>
+              <div class="service-foot">
+                <span class="service-meta">Замена сотрудника за 4 часа</span>
+                <button type="button" class="btn btn-teal btn-sm pick-work-btn" data-dir="warehouse" data-work="Складской персонал">Подобрать бригаду</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIORITY 2: CLEANING (FROSTED GLASS WIPE INTERACTIVE) -->
+    <section class="section section-alt" id="cleaning">
+      <div class="container">
+        <div class="interactive-cleaning" data-reveal>
+          <div class="cleaning-info">
+            <div class="priority-tag is-teal">Приоритет 02 · Клининг</div>
+            <h2 class="section-title" style="margin-bottom:12px;">Клининг складов, цехов, офисов и бытовок</h2>
+            <p class="service-desc" style="font-size:15.5px;">
+              Регулярная и генеральная уборка объектов. Подстраиваемся под ваш график, включая ночные смены, чтобы не останавливать отгрузку. Можно вести одним договором со складским персоналом.
+            </p>
+            <ul class="service-bullets" style="margin-bottom:24px;">
+              <li>Ежедневная уборка складов, производственных цехов и рамп</li>
+              <li>Генеральная уборка и уборка после ремонта или переезда</li>
+              <li>Поломоечные машины для больших площадей</li>
+              <li>Офисы, санузлы, бытовки и столовые</li>
+              <li>Контроль по чек-листу и фотоотчёт по каждому выезду</li>
+            </ul>
+            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+              <button type="button" class="btn btn-teal pick-work-btn" data-dir="cleaning" data-work="Генеральная уборка склада">Подобрать клининг-бригаду</button>
+              <button type="button" class="btn btn-outline-dark" id="resetFrostBtn">Обновить стекло</button>
+            </div>
+          </div>
+
+          <div class="cleaning-stage" id="cleaningStage">
+            <picture>
+              <source srcset="assets/img/cleaning-960.webp" type="image/webp" />
+              <img src="assets/img/cleaning-960.jpg" alt="Клининг складского помещения CRESCO" width="960" height="640" loading="lazy" />
+            </picture>
+            <canvas class="cleaning-frost-canvas" id="cleaningFrostCanvas" aria-label="Интерактивное матовое стекло — проведите, чтобы протереть"></canvas>
+            <div class="stage-pill">Проведите курсором или пальцем — протрите стекло до блеска</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRIORITY 3: SNOW REMOVAL & LANDSCAPE DESIGN -->
+    <section class="section" id="territory">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="priority-tag is-slate">Приоритет 03 · Территория круглый год</div>
+            <h2 class="section-title">Уборка снега и ландшафтный дизайн</h2>
+            <p class="section-sub">
+              Зимой расчищаем рампы, парковки и кровли, летом — ухаживаем за газонами, озеленяем входные группы и содержим территорию по сезонному графику.
+            </p>
+          </div>
+        </div>
+
+        <div class="duo-grid">
+          <article class="thematic-card is-snow" id="snowCard" data-reveal>
+            <picture>
+              <source srcset="assets/img/snow-960.webp" type="image/webp" />
+              <img src="assets/img/snow-960.jpg" alt="Уборка снега на территории и парковках" class="thematic-bg-img" width="960" height="640" loading="lazy" />
+            </picture>
+            <div class="thematic-scrim" aria-hidden="true"></div>
+            <canvas class="thematic-canvas" id="snowCardCanvas" aria-hidden="true"></canvas>
+            <div class="thematic-content">
+              <div class="priority-tag" style="background:rgba(125,211,252,0.2); color:#bae6fd;">Зима · Проведите, чтобы расчистить</div>
+              <h3>Уборка снега</h3>
+              <p>Чистим территорию, подъезды, парковки, рампы и кровли, вывозим снег. Разово после снегопада или по договору на сезон.</p>
+              <div class="thematic-tags">
+                <span>Ручная уборка рамп и парковок</span>
+                <span>Очистка кровель от наледи</span>
+                <span>Посыпка реагентами</span>
+                <span>Погрузка и вывоз снега</span>
+              </div>
+              <button type="button" class="btn btn-primary pick-work-btn" data-dir="snow" data-work="Уборка территории и рамп">Подобрать бригаду на снег</button>
+            </div>
+          </article>
+
+          <article class="thematic-card is-landscape" id="landscapeCard" data-reveal>
+            <picture>
+              <source srcset="assets/img/landscape-960.webp" type="image/webp" />
+              <img src="assets/img/landscape-960.jpg" alt="Ландшафтный дизайн и благоустройство территории" class="thematic-bg-img" width="960" height="640" loading="lazy" />
+            </picture>
+            <div class="thematic-scrim" aria-hidden="true"></div>
+            <canvas class="thematic-canvas" id="landscapeCardCanvas" aria-hidden="true"></canvas>
+            <div class="thematic-content">
+              <div class="priority-tag" style="background:rgba(94,234,212,0.2); color:#99f6e4;">Тёплый сезон · Живые линии рельефа</div>
+              <h3>Ландшафтный дизайн и благоустройство</h3>
+              <p>Держим территорию в порядке весь тёплый сезон: косим, ухаживаем за посадками, озеленяем входные группы и убираем листву.</p>
+              <div class="thematic-tags">
+                <span>Покос и стрижка газонов</span>
+                <span>Уход за кустарниками и деревьями</span>
+                <span>Озеленение входных групп</span>
+                <span>Сезонная уборка территории</span>
+              </div>
+              <button type="button" class="btn btn-teal pick-work-btn" data-dir="landscape" data-work="Озеленение и уход за газонами">Подобрать бригаду на ландшафт</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPRING BRIGADE CONFIGURATOR & 3-STATE FORM (STRICTLY NO PRICES) -->
+    <section class="section config-section" id="configurator">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Интерактивный подбор смены</div>
+            <h2 class="section-title">Соберите состав бригады под вашу задачу</h2>
+            <p class="section-sub">
+              Выберите направление, формат смены и количество людей — мы сформируем состав бригады и подготовим индивидуальный расчёт условий по вашему объекту.
+            </p>
+          </div>
+        </div>
+
+        <div class="config-grid">
+          <!-- Left: Spring Controls -->
+          <div class="glass-card">
+            <div class="cfg-block">
+              <div class="cfg-label">
+                <span>1. Направление</span>
+                <span class="cfg-label-mono" id="cfgDirCode">СКЛАД</span>
+              </div>
+              <div class="seg-pills" id="cfgDirGroup" role="radiogroup" aria-label="Выбор направления">
+                <button type="button" class="seg-pill is-active" data-dir="warehouse">Склад</button>
+                <button type="button" class="seg-pill" data-dir="cleaning">Клининг</button>
+                <button type="button" class="seg-pill" data-dir="snow">Уборка снега</button>
+                <button type="button" class="seg-pill" data-dir="landscape">Ландшафтный дизайн</button>
+              </div>
+            </div>
+
+            <div class="cfg-block">
+              <div class="cfg-label">
+                <span>2. Тип работ</span>
+              </div>
+              <div class="seg-pills" id="cfgWorkGroup"></div>
+            </div>
+
+            <div class="cfg-block">
+              <div class="cfg-label">
+                <span>3. Количество человек в бригаде</span>
+                <span class="cfg-label-mono" id="cfgLeadHint">Старший бригады включён</span>
+              </div>
+              <div class="headcount-box">
+                <div class="headcount-top">
+                  <div class="spring-counter">
+                    <span class="spring-num" id="headcountDisplay">6</span>
+                    <span class="spring-unit" id="headcountUnit">человек</span>
+                  </div>
+                  <div class="stepper-controls">
+                    <button type="button" class="step-btn" id="stepMinus" aria-label="Уменьшить количество человек">−</button>
+                    <button type="button" class="step-btn" id="stepPlus" aria-label="Увеличить количество человек">+</button>
+                  </div>
+                </div>
+                <input type="range" class="range-slider" id="headcountRange" min="2" max="40" value="6" aria-label="Количество человек в бригаде" />
+                <div class="worker-dots" id="workerDots" aria-hidden="true"></div>
+                <div class="worker-legend">
+                  <span>● Белые — исполнители на объекте</span>
+                  <span style="color:var(--amber);">● Золотой — старший бригады / координатор</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="cfg-block">
+              <div class="cfg-label"><span>4. Смена и график</span></div>
+              <div class="seg-pills" id="cfgShiftGroup">
+                <button type="button" class="seg-pill" data-shift="Разовый выход (от 4 ч)">Разовый выход (от 4 ч)</button>
+                <button type="button" class="seg-pill is-active" data-shift="Дневная смена (8–12 ч)">Дневная смена (8–12 ч)</button>
+                <button type="button" class="seg-pill" data-shift="Ночная смена">Ночная смена</button>
+                <button type="button" class="seg-pill" data-shift="Постоянный график">Постоянный график</button>
+              </div>
+            </div>
+
+            <div class="cfg-block">
+              <div class="cfg-label"><span>5. Закрывающие документы</span></div>
+              <div class="seg-pills" id="cfgVatGroup">
+                <button type="button" class="seg-pill is-active" data-vat="Договор с НДС">С НДС</button>
+                <button type="button" class="seg-pill" data-vat="Договор без НДС">Без НДС</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Live Brigade Spec + 3-State Form -->
+          <div class="summary-card" id="summaryCard">
+            <div class="summary-header">
+              <h3 class="summary-title">Состав вашей бригады</h3>
+              <span class="summary-tag">Без предоплаты</span>
+            </div>
+
+            <div class="summary-rows">
+              <div class="summary-row"><span>Направление</span><strong id="sumDir">Склад</strong></div>
+              <div class="summary-row"><span>Тип работ</span><strong id="sumWork">Погрузка и разгрузка</strong></div>
+              <div class="summary-row"><span>Состав</span><strong id="sumComposition">5 исполнителей + 1 старший (6 чел.)</strong></div>
+              <div class="summary-row"><span>Смена / график</span><strong id="sumShift">Дневная смена (8–12 ч)</strong></div>
+              <div class="summary-row"><span>Учёт и документы</span><strong id="sumDocs">Табель, акт · Договор с НДС</strong></div>
+              <div class="summary-row"><span>Подача бригады</span><strong>Срочно от 2 часов / по плану</strong></div>
+            </div>
+
+            <div class="summary-note">
+              Условия и коммерческое предложение рассчитываем индивидуально под объём, график и особенности вашего объекта. Перезвоним за 15 минут.
+            </div>
+
+            <!-- State 1 & 2: Active Form -->
+            <form class="form-active-panel" id="leadForm" novalidate>
+              <div class="form-field">
+                <label for="leadName">Ваше имя (необязательно)</label>
+                <input type="text" id="leadName" class="form-input" placeholder="Например, Алексей" autocomplete="name" />
+              </div>
+
+              <div class="form-field" id="phoneField">
+                <label for="leadPhone">Телефон для связи *</label>
+                <input type="tel" id="leadPhone" class="form-input" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required />
+                <div class="form-error-msg" id="phoneError">Укажите корректный номер телефона (10 цифр)</div>
+              </div>
+
+              <div class="form-field">
+                <label for="leadComment">Задача или адрес объекта (необязательно)</label>
+                <input type="text" id="leadComment" class="form-input" placeholder="Например, разгрузка 2 фур завтра к 9:00" />
+              </div>
+
+              <button type="submit" class="btn btn-primary submit-btn-full" id="leadSubmitBtn">
+                Запросить расчёт по бригаде
+              </button>
+              <p class="form-privacy">
+                Нажимая кнопку, вы соглашаетесь на обработку заявки. Пн–Пт 9:00–19:00, ночью — автоответчик.
+              </p>
+            </form>
+
+            <!-- State 3: Success Confirmation -->
+            <div class="form-success-panel" id="formSuccessPanel" aria-live="polite">
+              <div class="success-badge">✓ Заявка на подбор бригады сформирована</div>
+              <h4 class="success-title">Спасибо! Мы уже получили параметры смены</h4>
+              <p class="success-text" id="successDetails">
+                Перезвоним в течение 15 минут и уточним детали по объекту.
+              </p>
+              <div class="summary-note" id="successSpecBox" style="margin-bottom:14px;"></div>
+              <div class="success-actions">
+                <a href="https://wa.me/79035192025" target="_blank" rel="noopener" class="btn btn-teal" id="waConfirmLink">Отправить состав в WhatsApp</a>
+                <button type="button" class="btn btn-outline-dark" id="resetFormBtn">Изменить параметры</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER WITH SPRING SLIDER -->
+    <section class="section section-alt" id="cases">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Реальные результаты</div>
+            <h2 class="section-title">До и после работы бригад CRESCO</h2>
+            <p class="section-sub">Потяните разделитель или переключите кнопки — сравните состояние объекта до выхода бригады и после сдачи по чек-листу.</p>
+          </div>
+        </div>
+
+        <div class="ba-grid">
+          <div class="ba-card" data-reveal>
+            <div class="ba-stage" id="baPacking">
+              <picture>
+                <source srcset="assets/img/before-after/packing-before-960.webp" type="image/webp" />
+                <img src="assets/img/before-after/packing-before-960.jpg" alt="До: россыпь товара на складе" width="960" height="600" loading="lazy" />
+              </picture>
+              <div class="ba-after-wrap">
+                <picture>
+                  <source srcset="assets/img/before-after/packing-after-960.webp" type="image/webp" />
+                  <img src="assets/img/before-after/packing-after-960.jpg" alt="После: промаркированные короба на паллете" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <span class="ba-tag ba-tag-before">До</span>
+              <span class="ba-tag ba-tag-after">После</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+            </div>
+            <div class="ba-meta">
+              <div>
+                <h3>Фасовка и упаковка партии</h3>
+                <p>Было: россыпь товара. Стало: промаркированные короба на паллете.</p>
+              </div>
+              <div class="ba-presets" data-for="baPacking">
+                <button type="button" data-to="88">До</button>
+                <button type="button" class="on" data-to="50">50/50</button>
+                <button type="button" data-to="12">После</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="ba-card" data-reveal>
+            <div class="ba-stage" id="baCleaning">
+              <picture>
+                <source srcset="assets/img/before-after/cleaning-before-960.webp" type="image/webp" />
+                <img src="assets/img/before-after/cleaning-before-960.jpg" alt="До: складское помещение до уборки" width="960" height="600" loading="lazy" />
+              </picture>
+              <div class="ba-after-wrap">
+                <picture>
+                  <source srcset="assets/img/before-after/cleaning-after-960.webp" type="image/webp" />
+                  <img src="assets/img/before-after/cleaning-after-960.jpg" alt="После: чистый склад после генеральной уборки" width="960" height="600" loading="lazy" />
+                </picture>
+              </div>
+              <span class="ba-tag ba-tag-before">До</span>
+              <span class="ba-tag ba-tag-after">После</span>
+              <div class="ba-divider"></div>
+              <div class="ba-handle" aria-hidden="true">↔</div>
+            </div>
+            <div class="ba-meta">
+              <div>
+                <h3>Уборка складского помещения</h3>
+                <p>Генеральная уборка после разгрузки: пол, стеллажи, зона приёмки.</p>
+              </div>
+              <div class="ba-presets" data-for="baCleaning">
+                <button type="button" data-to="88">До</button>
+                <button type="button" class="on" data-to="50">50/50</button>
+                <button type="button" data-to="12">После</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW WE WORK & GUARANTEES -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-eyebrow">Прозрачный процесс</div>
+            <h2 class="section-title">Как организуем выход бригады</h2>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card" data-reveal>
+            <div class="step-num">01 / ЗАЯВКА</div>
+            <h3>Уточняем задачу</h3>
+            <p>Звоните или оставляете состав бригады: направление, транспорт или объём, время выхода и требования объекта.</p>
+          </div>
+          <div class="step-card" data-reveal>
+            <div class="step-num">02 / ПОДБОР</div>
+            <h3>Собираем бригаду</h3>
+            <p>Назначаем исполнителей и старшего бригады. Спецодежду и перчатки сотрудники привозят свои.</p>
+          </div>
+          <div class="step-card" data-reveal>
+            <div class="step-num">03 / ВЫЕЗД</div>
+            <h3>Выходим на объект</h3>
+            <p>Срочно — от 2 часов, по плану — ровно к назначенному времени. Старший принимает задачу у вашего ответственного.</p>
+          </div>
+          <div class="step-card" data-reveal>
+            <div class="step-num">04 / ЗАКРЫТИЕ</div>
+            <h3>Табель и документы</h3>
+            <p>По итогам смены вы подписываете табель или акт. Оформляем договор, счета и закрывающие документы с НДС или без.</p>
+          </div>
+        </div>
+
+        <div class="guarantees-bar" data-reveal>
+          <div class="g-item">
+            <strong>15 минут</strong>
+            <span>перезваниваем по заявке и даём состав бригады</span>
+          </div>
+          <div class="g-item">
+            <strong>от 2 часов</strong>
+            <span>срочный выход бригады на склад или территорию</span>
+          </div>
+          <div class="g-item">
+            <strong>4 часа</strong>
+            <span>оперативная замена сотрудника при необходимости</span>
+          </div>
+          <div class="g-item">
+            <strong>Табель и акт</strong>
+            <span>оплата только за фактически отработанные часы</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER & CONTACTS -->
+  <footer class="site-footer" id="contacts">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/brand/cresco-logo-header-dark.svg" alt="CRESCO Outsourcing" class="footer-logo" width="175" height="48" loading="lazy" />
+          <p class="footer-desc">
+            CRESCO Outsourcing — складской персонал по договору и табелю. Погрузка, фасовка, упаковка, комплектация, а также клининг, уборка снега и благоустройство территории.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Связаться с нами</h4>
+          <a href="tel:+79035192025" class="footer-phone">8 903 519-20-25</a>
+          <p class="footer-note">Пн–Пт 9:00–19:00. Заявки по телефону принимаем в рабочие часы и ночью на автоответчик.</p>
+          <a href="https://wa.me/79035192025" target="_blank" rel="noopener" class="btn btn-teal btn-sm">Написать в WhatsApp</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Направления</h4>
+          <ul style="list-style:none; padding:0; margin:0; display:grid; gap:8px; font-size:14px;">
+            <li><a href="#warehouse">Склад: погрузка, фасовка, упаковка</a></li>
+            <li><a href="#cleaning">Клининг складов, цехов и бытовок</a></li>
+            <li><a href="#territory">Уборка снега и наледи</a></li>
+            <li><a href="#territory">Ландшафтный дизайн и территория</a></li>
+            <li><a href="#configurator">Подбор состава бригады</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© CRESCO Outsourcing</span>
+        <span>Договор, табели, акты и счета · Работаем с НДС и без НДС</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
